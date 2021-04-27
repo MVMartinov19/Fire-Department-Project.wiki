@@ -29,8 +29,4 @@
 <td>4</td>
 </tr>
 
-<tr> 
-<td> <a href = "https://github.com/MKGeorgieva19/String-Project/wiki/Programs-we-used"> Programs we used</a></td>
-<td>5</td>
-</tr>
 </table>
