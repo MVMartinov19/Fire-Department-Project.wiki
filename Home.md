@@ -10,12 +10,12 @@
 </tr>
 
 <tr>
-<td><a href = "https://github.com/MKGeorgieva19/String-Project/wiki">Home</a></td>
+<td><a href = "https://github.com/MVMartinov19/Fire-Department-Project/wiki">Home</a></td>
 <td>1</td>
 </tr>
 
 <tr>
-<td><a href = "https://github.com/MKGeorgieva19/String-Project/wiki/About-Project">About Project </a></td>
+<td><a href = "https://github.com/MVMartinov19/Fire-Department-Project/wiki/About-Project">About Project </a></td>
 <td>2</td>
 </tr>
 
