@@ -20,20 +20,7 @@
 </tr>
 
 <tr>
-<td><a href = "https://github.com/MVMartinov19/Fire-Department-Project/wiki/About-Us
-
-
-
-
-
-
-
-
-
-
-
-
-"> About us</a></td>
+<td><a href = "https://github.com/MVMartinov19/Fire-Department-Project/wiki/About-Us"> About us</a></td>
 <td>3</td>
 </tr>
 
